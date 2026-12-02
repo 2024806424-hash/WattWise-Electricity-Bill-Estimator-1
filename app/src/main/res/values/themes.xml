@@ -1,0 +1,21 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.IndividualAssigmentwafiuddeen"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorTertiary">@color/accent</item>
+
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/background</item>
+
+    </style>
+
+    <style name="Theme.IndividualAssigmentwafiuddeen"
+        parent="Base.Theme.IndividualAssigmentwafiuddeen" />
+
+</resources>

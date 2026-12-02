@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Details"
+            android:textColor="@color/primary"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/tvDetailMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Month: January"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/tvDetailUnits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Units: 250 kWh"
+            android:textSize="17sp"
+            android:textColor="@color/black"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/tvDetailCharges"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Charges: RM 60.30"
+            android:textSize="17sp"
+            android:textColor="@color/black"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/tvDetailRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate: 5%"
+            android:textSize="17sp"
+            android:textColor="@color/black"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/tvDetailFinalCost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final Cost: RM 57.29"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="@color/success"
+            android:padding="10dp"
+            android:layout_marginBottom="25dp" />
+
+        <Button
+            android:id="@+id/btnEditBill"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="EDIT BILL"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/primary" />
+
+        <Button
+            android:id="@+id/btnDeleteBill"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="DELETE BILL"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/error"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/btnBackDetails"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="BACK TO HISTORY"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/gray"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+</ScrollView>

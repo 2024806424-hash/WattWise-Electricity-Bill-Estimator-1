@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Application Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About WattWise"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Student Picture -->
+        <ImageView
+            android:id="@+id/imgStudent"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_gravity="center"
+            android:src="@drawable/student_photo"
+            android:scaleType="centerCrop"
+            android:contentDescription="Student picture"
+            android:layout_marginBottom="15dp" />
+
+        <!-- Student Information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STUDENT INFORMATION"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/tvStudentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name: Muhammad Wafiuddeen"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <TextView
+            android:id="@+id/tvStudentId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2024806424"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <TextView
+            android:id="@+id/tvCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course: CDCS 251 5B - Netsentric"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCE3ED"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp" />
+
+        <!-- Application Information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="APPLICATION INFORMATION"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application: WattWise - Electricity Bill Estimator"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:padding="8dp" />
+
+        <!-- GitHub Repository Link -->
+        <TextView
+            android:id="@+id/tvAppWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Website: https://github.com/2024806424-hash/WattWise-Electricity-Bill-Estimator"
+            android:textColor="@color/primary"
+            android:textSize="15sp"
+            android:autoLink="web"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="8dp" />
+
+        <!-- How to Use -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HOW TO USE WATTWISE"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Open WattWise and select the electricity billing month.\n\n2. Enter your electricity usage in kWh (between 1 and 1000).\n\n3. Adjust the rebate slider from 0% to 5%.\n\n4. Tap Calculate Bill to calculate your electricity charges.\n\n5. View the total charges and final cost after rebate.\n\n6. Tap Save Bill to store your calculation in the local database.\n\n7. Open Bill History to view your saved bills.\n\n8. Select a saved bill to view its details, edit the information or delete the record."
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:padding="8dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#DCE3ED"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="15dp" />
+
+        <!-- Copyright -->
+        <TextView
+            android:id="@+id/tvCopyright"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 WattWise. All Rights Reserved."
+            android:textColor="@color/gray"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:padding="10dp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBackAbout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="BACK TO CALCULATOR"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/primary"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>
